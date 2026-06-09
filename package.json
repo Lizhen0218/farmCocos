@@ -1,0 +1,10 @@
+{
+  "name": "farm-cocos-client",
+  "version": "3.8.8",
+  "description": "Farm and stall mini game Cocos Creator client prototype",
+  "private": true,
+  "creator": {
+    "version": "3.8.8"
+  },
+  "uuid": "f505ffdf-bff8-45b8-a5ed-855fa4c7f369"
+}

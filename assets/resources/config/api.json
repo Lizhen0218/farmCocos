@@ -1,0 +1,5 @@
+{
+  "apiBaseUrl": "http://localhost:8080",
+  "defaultLoginCode": "dev001",
+  "defaultNickName": "测试农场主"
+}
